@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pausa Dark Palette -->
+    <color name="pausa_window_bg">#FF121714</color>
+    <color name="pausa_surface">#FF1A211D</color>
+    <color name="pausa_primary">#FF8EC5B2</color>
+    <color name="pausa_primary_container">#FF204238</color>
+    <color name="pausa_on_primary_container">#FFCBE8DD</color>
+    <color name="pausa_secondary">#FFE6987B</color>
+    <color name="pausa_on_surface">#FFECEFE9</color>
+    <color name="pausa_on_surface_variant">#FFABB5AC</color>
+    <color name="pausa_outline_variant">#FF2D3730</color>
+</resources>

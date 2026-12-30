@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyApplication" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/pausa_window_bg</item>
+        <item name="colorPrimary">@color/pausa_primary</item>
+        <item name="colorPrimaryContainer">@color/pausa_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/pausa_on_primary_container</item>
+        <item name="colorSecondary">@color/pausa_secondary</item>
+        <item name="colorSurface">@color/pausa_surface</item>
+        <item name="colorOnSurface">@color/pausa_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/pausa_on_surface_variant</item>
+        <item name="colorOutlineVariant">@color/pausa_outline_variant</item>
+    </style>
+
+    <style name="Widget.Pausa.BottomNavigation.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/pausa_primary_container</item>
+    </style>
+
+    <style name="Widget.Pausa.NavigationRail.ActiveIndicator" parent="Widget.Material3.NavigationRailView.ActiveIndicator">
+        <item name="android:color">@color/pausa_primary_container</item>
+    </style>
+</resources>
